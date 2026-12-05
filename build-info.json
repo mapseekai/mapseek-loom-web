@@ -1,15 +1,15 @@
 {
   "application": "Mapseek Loom",
-  "build": "2026-10-22-r2",
-  "sourceCommit": "bd919ad47d52b42a30f092ac61d20145b70768aa",
-  "releaseTag": "static-2026-10-22-r2",
-  "builtAt": "2026-10-22T02:08:59.961169+00:00",
+  "build": "2026-12-05",
+  "sourceCommit": "64333a0f24d22c763b9bb01c49c2e12540470362",
+  "releaseTag": "static-2026-12-05",
+  "builtAt": "2026-12-05T01:18:03.128060+00:00",
   "routing": "hash",
   "emap": "0.15.0",
   "apacheArrow": "17.0.0",
   "duckdbWasm": "1.33.1-dev64.0",
   "maplibre": "6.5.0",
-  "loom": "0.0.1",
+  "loom": "0.0.2",
   "sdk": "0.4.0",
-  "workbench": "0.2.0"
+  "workbench": "0.2.1-cloud.20"
 }
