@@ -1,0 +1,1 @@
+function s(a){const r=new AbortController,e=new Map,t=()=>{for(const[o,n]of e)o.removeEventListener("abort",n);e.clear()};for(const o of a){if(!o||e.has(o))continue;if(o.aborted){r.abort(o.reason),t();break}const n=()=>{r.abort(o.reason),t()};e.set(o,n),o.addEventListener("abort",n,{once:!0})}return{signal:r.signal,dispose:t}}export{s as o};
