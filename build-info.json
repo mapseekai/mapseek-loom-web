@@ -1,10 +1,10 @@
 {
   "application": "Mapseek Loom",
   "build": "2026-12-09",
-  "sourceCommit": "2d5e2d04079cdd9053070ed8051abcbca7e74920",
-  "builtAt": "2026-12-08T23:52:53.449Z",
+  "sourceCommit": "b2bc662e006c883314bac1630a7bbb822848cebf",
+  "builtAt": "2026-12-09T07:39:37.377Z",
   "routing": "hash",
-  "emap": "0.16.3",
+  "emap": "0.16.4",
   "emapGdalPlugin": "0.3.0",
   "emapPostgisPlugin": "0.5.0",
   "apacheArrow": "17.0.0",
